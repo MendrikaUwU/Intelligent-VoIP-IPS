@@ -79,7 +79,7 @@ The reported results are experimental findings and do not constitute a productio
 
 ## Copyright & Usage Restrictions
 
-**© 2026 Mendrika. All Rights Reserved.**
+**© 2026 MendrikaUwU. All Rights Reserved.**
 
 This repository contains original research documentation, technical descriptions, architectural materials, and other intellectual contributions.
 
@@ -102,6 +102,6 @@ For permission requests, please contact the author through LinkedIn.
 
 ## Author
 
-**Mendrika**
+**MendrikaUwU**
 
 Telecommunications & Security | Linux | Network Security | Applied AI
