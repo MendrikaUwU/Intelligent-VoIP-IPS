@@ -59,11 +59,15 @@ These results reflect the experimental conditions of the research and should not
 
 **Academic level:** Master's Degree in Networks and Telecommunications
 
-**Research title:**
+**Official research title:**
 
-*Design of an Intelligent Machine-Learning-Based Intrusion Prevention System for VoIP Communications.*
+*Conception et Réalisation d'un système de prévention d'intrusion intelligent pour la sécurisation des communications VoIP.*
 
-This research project was completed and defended in 2026.
+**English translation:**
+
+*Design and Implementation of an Intelligent Intrusion Prevention System for Securing VoIP Communications.*
+
+**Research status:** Completed and defended in **September 10,2026**.
 
 ## Scope and Limitations
 
