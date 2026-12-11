@@ -12,7 +12,7 @@ The system was developed as part of a Master's research project in Networks and 
 
 ## Experimental Workflow
 
-![Intelligent VoIP IPS - Experimental Workflow](docs/assets/figures/ips_experimental_workflow.png)
+![Intelligent VoIP IPS - Experimental Workflow](docs/assets/figures/ips_workflow.png)
 
 *High-level overview of the proposed hybrid IPS, from VoIP traffic collection and feature extraction to machine-learning analysis and prevention decisions.*
 
