@@ -1,14 +1,20 @@
-# Intelligent VoIP Intrusion Prevention System
+# Intelligent VoIP Intrusion Prevention System (IPS)
 
-**An intelligent hybrid machine-learning approach for intrusion prevention in VoIP communications.**
+**An intelligent hybrid machine-learning approach for securing SIP-based VoIP communications.**
 
 ## Overview
 
-This project explores the design of an intelligent Intrusion Prevention System (IPS) for Voice over IP (VoIP) communications.
+This project presents the design and implementation of an intelligent Intrusion Prevention System (IPS) for Voice over IP (VoIP) communications.
 
-It combines supervised and unsupervised machine-learning approaches to identify suspicious activity in SIP-based VoIP traffic and support risk-based prevention decisions.
+It combines supervised classification and unsupervised anomaly detection to identify suspicious activity in SIP-based VoIP traffic and support risk-based prevention decisions.
 
-The project was developed as part of a Master's research project in Networks and Telecommunications.
+The system was developed as part of a Master's research project in Networks and Telecommunications.
+
+## Experimental Workflow
+
+![Intelligent VoIP IPS - Experimental Workflow](docs/assets/figures/ips_workflow.png)
+
+*Overview of the proposed hybrid IPS, from SIP traffic collection and feature extraction to machine-learning analysis and prevention decisions.*
 
 ## Research Objectives
 
@@ -22,28 +28,66 @@ The project was developed as part of a Master's research project in Networks and
 The proposed system combines two complementary machine-learning approaches:
 
 - **Random Forest:** supervised classification of known attack patterns.
-- **Isolation Forest:** anomaly detection to identify potentially unusual traffic.
+- **Isolation Forest:** unsupervised anomaly detection for potentially unusual traffic patterns.
 
 Their outputs contribute to a hybrid risk-assessment mechanism supporting three possible decisions:
 
 | Decision | Description |
 |---|---|
-| PASS | Allow the traffic |
+| PASS | Allow legitimate traffic |
 | ALERT | Flag suspicious activity for further attention |
-| DROP | Block traffic assessed as highly threatening |
+| DROP | Block traffic assessed as malicious |
 
-*This section presents a high-level conceptual overview. Internal implementation details and model configurations are intentionally withheld.*
+The architecture and methodology are documented at a high level. Internal implementation details and model configurations are intentionally withheld.
+
+## Experimental Approach
+
+The experimental work was conducted in two main phases:
+
+### 1. Initial Development
+
+A synthetic dataset containing **6,500 samples** was used to establish the initial system design, develop the machine-learning models, and build the hybrid detection approach.
+
+### 2. Validation with Real Data
+
+The developed system was subsequently evaluated using a dataset containing **640 real traffic samples**.
+
+This validation phase was intended to assess the system's ability to distinguish legitimate traffic from malicious activity under real-data conditions.
 
 ## Experimental Results
 
-The final experimental evaluation of the hybrid model achieved:
+The final Hybrid v7 model was evaluated on a test subset containing **128 samples**:
 
-- **Recall:** 100%
-- **False Positive Rate:** 10.53%
-- **False Positives:** 8
-- **False Negatives:** 0
+- 76 normal traffic samples.
+- 52 attack samples.
 
-These results reflect the experimental conditions of the research and should not be interpreted as a guarantee of performance in real-world production environments.
+| Metric | Random Forest | Isolation Forest | Hybrid v7 |
+|---|---:|---:|---:|
+| Accuracy | 97.7% | 40.6% | 93.8% |
+| Recall | 94.23% | 100% | 100% |
+| False Positives | 0 | 76 | 8 |
+| False Negatives | 3 | 0 | 0 |
+
+The hybrid model achieved **100% recall** on the evaluated test subset, identifying all attack samples, with 8 false positives.
+
+Although Random Forest achieved higher overall accuracy, the hybrid approach combined complete attack detection with substantially fewer false positives than Isolation Forest.
+
+### Detailed Experimental Analysis
+
+![Detailed experimental analysis of Hybrid v7](docs/assets/figures/graphique%20v7.png)
+
+*Feature distributions, ROC curves, confusion matrix, and Random Forest feature importance.*
+
+For further details, see [Experimental Results](docs/results.md).
+
+## Documentation
+
+Explore the different aspects of the research project:
+
+- [System Architecture](docs/architecture.md)
+- [Research Methodology](docs/methodology.md)
+- [Experimental Results](docs/results.md)
+- [Copyright and Usage Restrictions](COPYRIGHT.md)
 
 ## Technologies and Tools
 
@@ -53,7 +97,7 @@ These results reflect the experimental conditions of the research and should not
 - SIP / VoIP
 - Asterisk
 - Jupyter Notebook
-- Network traffic analysis
+- Network Traffic Analysis
 
 ## Research Context
 
@@ -67,13 +111,13 @@ These results reflect the experimental conditions of the research and should not
 
 *Design and Implementation of an Intelligent Intrusion Prevention System for Securing VoIP Communications.*
 
-**Research status:** Completed and defended in **2026**.
+**Research status:** Completed and defended on 10 September 2026.
 
 ## Scope and Limitations
 
 This repository serves as a professional and technical presentation of the research project.
 
-It does not provide the complete source code, trained models, datasets, packet captures, notebooks, or internal implementation details.
+It does not provide the complete source code, trained models, datasets, packet captures, notebooks, or sensitive internal implementation details.
 
 The reported results are experimental findings and do not constitute a production deployment or a security certification.
 
