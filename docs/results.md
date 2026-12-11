@@ -38,7 +38,7 @@ The dataset was divided into three subsets:
 
 The following figure presents the results obtained during the synthetic-data evaluation, including feature distributions, ROC curves, the confusion matrix, and Random Forest feature importance.
 
-![Hybrid v7 - Synthetic Dataset Results](assets/figures/synthetic_dataset_results.png)
+![Hybrid v7 - Synthetic Dataset Results](assets/figures/synthetic-dataset-results.png)
 
 *Experimental evaluation of Hybrid v7 using synthetic data.*
 
