@@ -111,7 +111,7 @@ Explore the different aspects of the research project:
 
 *Design and Implementation of an Intelligent Intrusion Prevention System for Securing VoIP Communications.*
 
-**Research status:** Completed and defended on 10 September 2026.
+**Research status:** Completed and defended on September 2026.
 
 ## Scope and Limitations
 
