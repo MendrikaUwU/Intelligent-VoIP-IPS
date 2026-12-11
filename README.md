@@ -67,7 +67,7 @@ These results reflect the experimental conditions of the research and should not
 
 *Design and Implementation of an Intelligent Intrusion Prevention System for Securing VoIP Communications.*
 
-**Research status:** Completed and defended in **September 10, 2026**.
+**Research status:** Completed and defended in ** 2026**.
 
 ## Scope and Limitations
 
