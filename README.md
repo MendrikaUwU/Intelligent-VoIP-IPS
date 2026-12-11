@@ -12,9 +12,9 @@ The system was developed as part of a Master's research project in Networks and 
 
 ## Experimental Workflow
 
-![Intelligent VoIP IPS - Experimental Workflow](docs/assets/figures/ips_workflow.png)
+![Intelligent VoIP IPS - Experimental Workflow](docs/assets/figures/ips_experimental_workflow.png)
 
-*Overview of the proposed hybrid IPS, from SIP traffic collection and feature extraction to machine-learning analysis and prevention decisions.*
+*High-level overview of the proposed hybrid IPS, from VoIP traffic collection and feature extraction to machine-learning analysis and prevention decisions.*
 
 ## Research Objectives
 
@@ -27,7 +27,7 @@ The system was developed as part of a Master's research project in Networks and 
 
 The proposed system combines two complementary machine-learning approaches:
 
-- **Random Forest:** supervised classification of known attack patterns.
+- **Random Forest:** supervised classification based on learned traffic patterns.
 - **Isolation Forest:** unsupervised anomaly detection for potentially unusual traffic patterns.
 
 Their outputs contribute to a hybrid risk-assessment mechanism supporting three possible decisions:
@@ -42,43 +42,42 @@ The architecture and methodology are documented at a high level. Internal implem
 
 ## Experimental Approach
 
-The experimental work was conducted in two main phases:
+The research was conducted in two successive phases.
 
-### 1. Initial Development
+### Phase 1 — Synthetic Data Development
 
 A synthetic dataset containing **6,500 samples** was used to establish the initial system design, develop the machine-learning models, and build the hybrid detection approach.
 
-### 2. Validation with Real Data
+### Phase 2 — Real-World Data Validation
 
-The developed system was subsequently evaluated using a dataset containing **640 real traffic samples**.
+The developed system was subsequently evaluated using **640 real traffic samples** to assess its detection performance under real-data conditions.
 
-This validation phase was intended to assess the system's ability to distinguish legitimate traffic from malicious activity under real-data conditions.
+Both datasets followed the same 60/20/20 training, validation, and testing split.
 
-## Experimental Results
+For detailed results, see [Experimental Results](docs/results.md).
 
-The final Hybrid v7 model was evaluated on a test subset containing **128 samples**:
+## Key Experimental Results
 
-- 76 normal traffic samples.
-- 52 attack samples.
+### Synthetic Dataset
 
-| Metric | Random Forest | Isolation Forest | Hybrid v7 |
-|---|---:|---:|---:|
-| Accuracy | 97.7% | 40.6% | 93.8% |
-| Recall | 94.23% | 100% | 100% |
-| False Positives | 0 | 76 | 8 |
-| False Negatives | 3 | 0 | 0 |
+The Hybrid v7 model achieved:
 
-The hybrid model achieved **100% recall** on the evaluated test subset, identifying all attack samples, with 8 false positives.
+- Accuracy: **98.92%**
+- True Negatives: 396
+- False Positives: 4
+- False Negatives: 10
+- True Positives: 890
 
-Although Random Forest achieved higher overall accuracy, the hybrid approach combined complete attack detection with substantially fewer false positives than Isolation Forest.
+### Real Dataset
 
-### Detailed Experimental Analysis
+On the real-data test subset, the Hybrid v7 model achieved:
 
-![Detailed experimental analysis of Hybrid v7](docs/assets/figures/graphique%20v7.png)
+- Accuracy: **93.8%**
+- Recall: **100%**
+- False Positives: 8
+- False Negatives: 0
 
-*Feature distributions, ROC curves, confusion matrix, and Random Forest feature importance.*
-
-For further details, see [Experimental Results](docs/results.md).
+These results correspond to the evaluated test subsets and should not be interpreted as a guarantee of performance in production environments.
 
 ## Documentation
 
@@ -111,7 +110,7 @@ Explore the different aspects of the research project:
 
 *Design and Implementation of an Intelligent Intrusion Prevention System for Securing VoIP Communications.*
 
-**Research status:** Completed and defended on September 2026.
+**Research status:** Completed and defended in 2026.
 
 ## Scope and Limitations
 
